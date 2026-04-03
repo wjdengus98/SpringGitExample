@@ -9,7 +9,7 @@ public class HomeController {
 	
 	@GetMapping("/")
 	public String home(Model model) {
-		model.addAttribute("message", "Hello~~~~~~~");
+		model.addAttribute("message", "Hello~~~~~!!");
 		return "home";
 	}
 }
